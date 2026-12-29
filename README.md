@@ -8,9 +8,9 @@ This is my individual implementation extracted from the capstone group project.
 - Receipt related backend logic
 
 Files involved:
-- `src/server.js`
-- `src/storage.js`
-- JSON datasets inside `src/data/`
+- `server.js`
+- `storage.js`
+- JSON datasets inside `data/`
 
 > Note: This was a team project. Other logic in the source code belongs to teammates. The code was merged into the main repository by another team member.
 
