@@ -36,5 +36,6 @@ I developed the complete store‑location subsystem:
 Node.js | Express.js | MongoDB Atlas | Mongoose | REST‑API | Git
 
 ## Notes
+- Original group repository: https://github.com/nobodyhao-code/my-shopping-list
 - User‑authentication, shopping‑list modules are implemented by other team‑members and not included in this repository.
 - This module is part of the larger Capstone group deliverable; full group final report & timesheet are stored on Centria university internal learning platform.
